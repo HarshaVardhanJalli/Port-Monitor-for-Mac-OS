@@ -1,5 +1,7 @@
 # Port Monitor - Matrix Style
 
+<img width="692" height="694" alt="Screenshot 2026-03-29 at 3 09 49 PM" src="https://github.com/user-attachments/assets/0c13574c-5832-4d1f-89e2-89751c5d0709" />
+
 A lightweight macOS desktop widget that displays all listening TCP ports in real-time and lets you kill processes with a click. Built with Python and tkinter — no external dependencies.
 
 ![Python](https://img.shields.io/badge/Python-3.8+-green?style=flat-square)
